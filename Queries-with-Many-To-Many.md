@@ -1,5 +1,5 @@
 How it works?
-![tables pic](https://imgur.com/a/YqPLa0y)
+[Pic of tables](https://imgur.com/a/YqPLa0y)
 
 ```python
 user=User.query.filter_by(login='aboba').first()

@@ -8,6 +8,8 @@ Welcome to the sote wiki!
 5. [Jinja](https://jinja.palletsprojects.com/en/3.0.x/)
 6. [Flask Login](https://flask-login.readthedocs.io/en/latest/)
 
+## Pages
+
 1. [Intro](https://github.com/Sotemy/sote/wiki/Home/_edit)
 2. [Works with DB](https://github.com/Sotemy/sote/wiki/Home/_edit)
 3. [Changelog](https://github.com/Sotemy/sote/wiki/Home/_edit)
